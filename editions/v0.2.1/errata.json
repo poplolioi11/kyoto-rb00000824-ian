@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24403029",
+  "concept_doi": "10.5281/zenodo.24402859",
+  "base_archive_sha256": "98ed6e0c8046d0b9869ecf7c8dd174da3986c0db02505cacdd292f6948c5d7b5",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 21,
+      "unit": "f21-r-c06",
+      "start": 6,
+      "end": 7,
+      "before": "狂",
+      "after": "至",
+      "decision": "採用",
+      "reason": "「陳」下、「愚」上字首見橫折，下部見土，據字形作「至」。",
+      "source_image_sha256": "15d2bf90ed9b80d14e99c02a8d86138afdef983ae7a2b4b625b5d5223a6e43c4",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000824%2FRB00000824_00021_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        1275,
+        300,
+        1368,
+        1173
+      ],
+      "base_frame_sha256": "15d2bf90ed9b80d14e99c02a8d86138afdef983ae7a2b4b625b5d5223a6e43c4"
+    }
+  ]
+}
